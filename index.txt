@@ -1,0 +1,1308 @@
+<!DOCTYPE html>
+<html lang="en-ZA" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Primary Local SEO Meta Tags -->
+  <title>Cape Town CCTV Installation | Security Systems, Electric Fencing &amp; Gate Motors</title>
+  <meta name="description" content="Trusted CCTV camera installation, alarm systems, electric fencing, gate automation, intercoms &amp; access control across Cape Town. Free quotes: 079 634 4839." />
+  <meta name="keywords" content="Cape Town CCTV installation, CCTV installers Cape Town, electric fence installation Cape Town, gate motor repairs Cape Town, alarm systems Cape Town, intercom installation Cape Town, access control systems Cape Town, DStv installation Cape Town, security systems Western Cape" />
+  <meta name="author" content="Cape Town CCTV Installation" />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+  <link rel="canonical" href="https://capetowncctvinstallation.co.za/" />
+
+  <!-- Geographic & Local Search Signals (Cape Town, Western Cape, South Africa) -->
+  <meta name="geo.region" content="ZA-WC" />
+  <meta name="geo.placename" content="Cape Town" />
+  <meta name="geo.position" content="-33.9249;18.4241" />
+  <meta name="ICBM" content="-33.9249, 18.4241" />
+
+  <!-- Open Graph / Social Media Metadata -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_ZA" />
+  <meta property="og:site_name" content="Cape Town CCTV Installation" />
+  <meta property="og:title" content="Cape Town CCTV Installation | Protecting Cape Town, One Camera at a Time" />
+  <meta property="og:description" content="Professional CCTV installations, alarm systems, electric fencing, gate motors, intercoms &amp; access control for homes, complexes, offices &amp; warehouses in Cape Town." />
+  <meta property="og:url" content="https://capetowncctvinstallation.co.za/" />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1557597774-9d273605dfa9?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" />
+
+  <!-- Twitter Card Metadata -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Cape Town CCTV Installation | Security &amp; Automation Specialists" />
+  <meta name="twitter:description" content="Reliable residential &amp; commercial CCTV, electric fencing, gate automation &amp; alarm installations across Cape Town &amp; surrounding suburbs." />
+  <meta name="twitter:image" content="https://images.unsplash.com/photo-1557597774-9d273605dfa9?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" />
+
+  <!-- Google Font: Outfit (Applied Universally) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Outfit', 'sans-serif'],
+          },
+          colors: {
+            navy: {
+              950: '#07111F',
+              900: '#0B192C',
+              800: '#132742',
+              700: '#1E3A5F',
+            },
+            amberbrand: {
+              500: '#D97706',
+              600: '#B45309',
+              50: '#FFFBEB',
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <!-- Structured Data: LocalBusiness / SecuritySystem & OfferCatalog JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": ["LocalBusiness", "HomeAndConstructionBusiness"],
+        "@id": "https://capetowncctvinstallation.co.za/#organization",
+        "name": "Cape Town CCTV Installation",
+        "alternateName": "Cape Town CCTV & Security Solutions",
+        "slogan": "Protecting Cape Town, One Camera at a Time.",
+        "description": "Cape Town CCTV Installation is a professional security and technology solutions company specializing in CCTV camera installations, alarm systems, intercoms, electric fencing, gate motor automation, access control, and DStv installations for residential, commercial, and industrial properties across Cape Town.",
+        "url": "https://capetowncctvinstallation.co.za/",
+        "telephone": "+27796344839",
+        "email": "info@capetowncctvinstallation.co.za",
+        "priceRange": "$$",
+        "currenciesAccepted": "ZAR",
+        "paymentAccepted": "EFT, Cash, Card",
+        "image": "https://images.unsplash.com/photo-1557597774-9d273605dfa9?auto=format&fit=crop&w=1200&q=80",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Cape Town",
+          "addressRegion": "Western Cape",
+          "postalCode": "8001",
+          "addressCountry": "ZA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": -33.9249,
+          "longitude": 18.4241
+        },
+        "areaServed": [
+          { "@type": "City", "name": "Cape Town" },
+          { "@type": "Place", "name": "Cape Town CBD" },
+          { "@type": "Place", "name": "Northern Suburbs, Cape Town" },
+          { "@type": "Place", "name": "Southern Suburbs, Cape Town" },
+          { "@type": "Place", "name": "Atlantic Seaboard, Cape Town" },
+          { "@type": "Place", "name": "Bellville" },
+          { "@type": "Place", "name": "Durbanville" },
+          { "@type": "Place", "name": "Bloubergstrand" },
+          { "@type": "Place", "name": "Table View" },
+          { "@type": "Place", "name": "Milnerton" },
+          { "@type": "Place", "name": "Claremont" },
+          { "@type": "Place", "name": "Constantia" },
+          { "@type": "Place", "name": "Rondebosch" },
+          { "@type": "Place", "name": "Tokai" },
+          { "@type": "Place", "name": "Somerset West" }
+        ],
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+            "opens": "07:30",
+            "closes": "18:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": "Sunday",
+            "opens": "00:00",
+            "closes": "23:59",
+            "description": "24/7 Emergency Security & Technical Support"
+          }
+        ],
+        "sameAs": [
+          "https://www.facebook.com/share/1CU8okfTYy/?mibextid=wwXIfr"
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Security & Automation Services in Cape Town",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "CCTV Camera Installation & Maintenance",
+                "areaServed": "Cape Town"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Alarm Systems Installation",
+                "areaServed": "Cape Town"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Intercom Systems Installation",
+                "areaServed": "Cape Town"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Electric Fence Installation",
+                "areaServed": "Cape Town"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Gate Motor Installation & Repairs",
+                "areaServed": "Cape Town"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Access Control Systems",
+                "areaServed": "Cape Town"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "DStv Installation & Signal Repairs",
+                "areaServed": "Cape Town"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Security System Upgrades",
+                "areaServed": "Cape Town"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Residential & Commercial Security Solutions",
+                "areaServed": "Cape Town"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://capetowncctvinstallation.co.za/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Which areas in Cape Town do you cover for CCTV and security installations?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "We service all of Cape Town and surrounding suburbs, including Cape Town CBD, the Southern Suburbs (Claremont, Constantia, Rondebosch, Tokai), Northern Suburbs (Bellville, Durbanville, Brackenfell), Atlantic Seaboard, Milnerton, Table View, Bloubergstrand, and Somerset West."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Will my CCTV cameras, electric fence, and gate motor still work during power outages?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. All our CCTV recorders, alarm panels, electric fence energizers, and sliding or swing gate motors can be equipped with dedicated backup batteries and UPS units so your security remains active during power interruptions."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I view my Cape Town CCTV cameras live on my smartphone?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Every modern HD and IP camera system we install is configured with secure mobile app access on iOS and Android, allowing you to view live footage, playback recordings, and receive motion alerts from anywhere."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do you offer repairs and upgrades for existing security systems?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. In addition to new installations, we repair faulty gate motors, realign DStv dishes, replace failing backup batteries, fix electric fence faults, and upgrade older analog CCTV setups to crisp high-definition IP cameras."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body class="font-sans bg-white text-slate-800 antialiased selection:bg-navy-900 selection:text-white">
+
+  <!-- Top Contact & Local Coverage Bar -->
+  <div class="bg-navy-950 text-slate-300 text-xs border-b border-white/10">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-2 flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-2">
+        <span class="inline-block w-1.5 h-1.5 rounded-full bg-amberbrand-500"></span>
+        <span>Serving Cape Town &amp; Surrounding Areas • Residential, Commercial &amp; Industrial</span>
+      </div>
+      <div class="flex items-center gap-4 sm:gap-5">
+        <a href="mailto:info@capetowncctvinstallation.co.za" class="hidden sm:inline hover:text-white transition-colors">
+          info@capetowncctvinstallation.co.za
+        </a>
+        <a href="tel:+27796344839" class="font-medium text-white hover:text-amberbrand-500 transition-colors">
+          Call / WhatsApp: 079 634 4839
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Architectural Header -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <!-- Brand Identity -->
+      <a href="#top" class="flex items-center gap-3 group" aria-label="Cape Town CCTV Installation Home">
+        <!-- Geometric Architectural Monogram -->
+        <div class="w-9 h-9 rounded-lg bg-navy-900 flex items-center justify-center border border-navy-800 shadow-sm shrink-0">
+          <svg class="w-5 h-5 text-amberbrand-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 3l7 3v5c0 4.97-3.05 9.18-7 10-3.95-.82-7-5.03-7-10V6l7-3z" />
+            <circle cx="12" cy="11" r="2.2" />
+          </svg>
+        </div>
+        <div class="leading-tight">
+          <span class="block text-sm sm:text-[15px] font-semibold tracking-tight text-navy-900">
+            CAPE TOWN CCTV
+          </span>
+          <span class="block text-[10px] font-medium tracking-[0.16em] text-amberbrand-600 uppercase">
+            Installation &amp; Security
+          </span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="hidden md:flex items-center gap-7 text-[14px] font-medium text-slate-600" aria-label="Primary Navigation">
+        <a href="#services" class="hover:text-navy-900 transition-colors">Services</a>
+        <a href="#why-choose-us" class="hover:text-navy-900 transition-colors">Why Choose Us</a>
+        <a href="#coverage" class="hover:text-navy-900 transition-colors">Areas Served</a>
+        <a href="#faq" class="hover:text-navy-900 transition-colors">FAQ</a>
+        <a href="#quote" class="hover:text-navy-900 transition-colors">Contact</a>
+      </nav>
+
+      <!-- Desktop Action Buttons -->
+      <div class="hidden md:flex items-center gap-2.5">
+        <a href="https://wa.me/27796344839?text=Hi%20Cape%20Town%20CCTV%20Installation%2C%20I%20would%20like%20a%20quote%20for%20my%20property." target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-lg text-[13px] font-medium text-navy-900 border border-slate-300 hover:border-navy-900 transition-colors">
+          WhatsApp
+        </a>
+        <a href="#quote" class="px-4 py-2 rounded-lg text-[13px] font-medium bg-navy-900 text-white hover:bg-navy-800 transition-colors shadow-sm">
+          Request a Quote
+        </a>
+      </div>
+
+      <!-- Mobile Menu Toggle -->
+      <button id="mobile-menu-btn" type="button" class="md:hidden p-2 rounded-lg text-navy-900 hover:bg-slate-100 focus:outline-none" aria-expanded="false" aria-controls="mobile-menu" aria-label="Toggle Menu">
+        <svg id="menu-icon-open" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+        <svg id="menu-icon-close" class="w-5 h-5 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- Mobile Navigation Panel -->
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-200 px-4 pt-3 pb-5 space-y-2">
+      <a href="#services" class="block py-2 px-3 rounded-lg text-[14px] font-medium text-slate-700 hover:bg-slate-50">Services</a>
+      <a href="#why-choose-us" class="block py-2 px-3 rounded-lg text-[14px] font-medium text-slate-700 hover:bg-slate-50">Why Choose Us</a>
+      <a href="#coverage" class="block py-2 px-3 rounded-lg text-[14px] font-medium text-slate-700 hover:bg-slate-50">Areas Served</a>
+      <a href="#faq" class="block py-2 px-3 rounded-lg text-[14px] font-medium text-slate-700 hover:bg-slate-50">FAQ</a>
+      <a href="#quote" class="block py-2 px-3 rounded-lg text-[14px] font-medium text-slate-700 hover:bg-slate-50">Contact</a>
+      <div class="pt-2 grid grid-cols-2 gap-2">
+        <a href="https://wa.me/27796344839?text=Hi%20Cape%20Town%20CCTV%20Installation%2C%20I%20would%20like%20a%20quote." target="_blank" rel="noopener noreferrer" class="text-center py-2.5 px-3 rounded-lg text-[13px] font-medium border border-slate-300 text-navy-900">
+          WhatsApp Us
+        </a>
+        <a href="#quote" class="text-center py-2.5 px-3 rounded-lg text-[13px] font-medium bg-navy-900 text-white">
+          Free Quote
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- Hero Section with Professional Security Engineer & Restraint Typography -->
+    <section class="relative bg-navy-900 text-white overflow-hidden">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 py-12 sm:py-16 lg:py-20">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+
+          <!-- Left Column: SEO-Engineered Value Proposition -->
+          <div class="lg:col-span-7 space-y-5">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-white/15 text-[11px] font-medium tracking-wider uppercase text-amberbrand-500">
+              <span>Protecting Cape Town, One Camera at a Time</span>
+            </div>
+
+            <h1 class="text-2xl sm:text-3xl lg:text-[40px] font-semibold tracking-tight leading-[1.18] text-white">
+              Professional CCTV Installation &amp; Integrated Security Systems in Cape Town
+            </h1>
+
+            <p class="text-[15px] leading-relaxed text-slate-300 max-w-xl font-normal">
+              Cape Town CCTV Installation delivers reliable, neat, and modern security solutions—including HD/IP surveillance cameras, alarm systems, electric fencing, gate automation, intercoms, access control, and DStv installations for homes, complexes, offices, and warehouses across greater Cape Town.
+            </p>
+
+            <!-- Primary & Secondary CTAs -->
+            <div class="pt-1 flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
+              <a href="#quote" class="inline-flex items-center justify-center px-5 py-3 rounded-lg bg-amberbrand-500 hover:bg-amberbrand-600 text-navy-950 font-semibold text-[14px] transition-colors shadow-sm">
+                Get a Free On-Site Quote
+              </a>
+              <a href="https://wa.me/27796344839?text=Hi%20Cape%20Town%20CCTV%20Installation%2C%20I%20would%20like%20to%20enquire%20about%20a%20security%20installation." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center px-5 py-3 rounded-lg bg-white/10 hover:bg-white/15 border border-white/20 text-white font-medium text-[14px] transition-colors">
+                WhatsApp: 079 634 4839
+              </a>
+            </div>
+
+            <!-- Subtle Key Credentials Strip -->
+            <div class="pt-4 border-t border-white/10 grid grid-cols-3 gap-4 max-w-lg text-xs">
+              <div>
+                <span class="block font-semibold text-white text-[13px]">24/7 Support</span>
+                <span class="text-slate-400">Rapid technical response</span>
+              </div>
+              <div>
+                <span class="block font-semibold text-white text-[13px]">All Property Types</span>
+                <span class="text-slate-400">Residential &amp; commercial</span>
+              </div>
+              <div>
+                <span class="block font-semibold text-white text-[13px]">Cape Town Wide</span>
+                <span class="text-slate-400">Free site assessments</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Professional Security Technician / Engineer Portrait -->
+          <div class="lg:col-span-5">
+            <div class="relative rounded-xl overflow-hidden border border-white/15 bg-navy-800 shadow-xl">
+              <img
+                src="https://images.unsplash.com/photo-1581092921461-eab62e97a780?auto=format&amp;fit=crop&amp;w=900&amp;q=80"
+                alt="Professional Cape Town security technician inspecting modern surveillance and access control systems"
+                class="w-full h-[320px] sm:h-[380px] object-cover object-center"
+                loading="eager"
+                onerror="this.onerror=null;this.src='https://placehold.co/900x760/132742/F8FAFC?text=Cape+Town+CCTV+Technician';"
+              />
+              <!-- Bottom Architectural Caption Overlay -->
+              <div class="bg-navy-950/90 backdrop-blur-sm px-4 py-3.5 border-t border-white/10 flex items-center justify-between gap-3">
+                <div>
+                  <p class="text-[13px] font-medium text-white">Certified Security &amp; Automation Specialists</p>
+                  <p class="text-[11px] text-slate-400">Neat cabling, transparent quotes &amp; ongoing maintenance</p>
+                </div>
+                <span class="shrink-0 px-2.5 py-1 rounded bg-amberbrand-500/15 border border-amberbrand-500/30 text-amberbrand-500 text-[11px] font-medium">
+                  Cape Town, WC
+                </span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section (All 9 Services with Non-Copyright Photography — Zero Generic Icons) -->
+    <section id="services" class="py-14 sm:py-20 bg-slate-50 border-b border-slate-200">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <!-- Section Header -->
+        <div class="max-w-2xl mb-10 sm:mb-12">
+          <span class="text-[11px] font-semibold tracking-[0.15em] uppercase text-amberbrand-600">
+            Complete Security &amp; Technology Solutions
+          </span>
+          <h2 class="mt-1.5 text-2xl sm:text-[28px] font-semibold tracking-tight text-navy-900">
+            Our Security &amp; Automation Services in Cape Town
+          </h2>
+          <p class="mt-2.5 text-[15px] text-slate-600 leading-relaxed">
+            From perimeter protection to remote mobile surveillance, we supply, install, repair, and upgrade dependable systems tailored to South African properties.
+          </p>
+        </div>
+
+        <!-- 9 Services Grid -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+          <!-- Service 1: CCTV Camera Installation & Maintenance -->
+          <article class="bg-white rounded-xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-md transition-shadow flex flex-col">
+            <div class="aspect-[16/10] bg-slate-200 overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1557597774-9d273605dfa9?auto=format&amp;fit=crop&amp;w=800&amp;q=80"
+                alt="Outdoor HD security CCTV camera mounted on a building wall in Cape Town"
+                class="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
+                loading="lazy"
+                onerror="this.onerror=null;this.src='https://placehold.co/800x500/0B192C/FFFFFF?text=CCTV+Camera+Installation';"
+              />
+            </div>
+            <div class="p-5 flex-1 flex flex-col justify-between">
+              <div>
+                <span class="text-[11px] font-medium uppercase tracking-wider text-amberbrand-600">Surveillance</span>
+                <h3 class="mt-1 text-[17px] font-semibold text-navy-900">
+                  CCTV Camera Installation &amp; Maintenance
+                </h3>
+                <p class="mt-2 text-[14px] text-slate-600 leading-relaxed">
+                  High-definition IP and analog CCTV camera setups with night vision, NVR recording, live smartphone viewing, and preventative fault maintenance.
+                </p>
+              </div>
+              <div class="mt-4 pt-3 border-t border-slate-100">
+                <a href="#quote" data-service="CCTV Camera Installation & Maintenance" class="service-select-link text-[13px] font-medium text-navy-900 hover:text-amberbrand-600 transition-colors">
+                  Request CCTV Quote &rarr;
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Service 2: Alarm Systems -->
+          <article class="bg-white rounded-xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-md transition-shadow flex flex-col">
+            <div class="aspect-[16/10] bg-slate-200 overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1558002038-1055907df827?auto=format&amp;fit=crop&amp;w=800&amp;q=80"
+                alt="Modern smart home and business security alarm control keypad"
+                class="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
+                loading="lazy"
+                onerror="this.onerror=null;this.src='https://placehold.co/800x500/0B192C/FFFFFF?text=Alarm+Systems';"
+              />
+            </div>
+            <div class="p-5 flex-1 flex flex-col justify-between">
+              <div>
+                <span class="text-[11px] font-medium uppercase tracking-wider text-amberbrand-600">Intrusion Detection</span>
+                <h3 class="mt-1 text-[17px] font-semibold text-navy-900">
+                  Alarm Systems
+                </h3>
+                <p class="mt-2 text-[14px] text-slate-600 leading-relaxed">
+                  Wired and wireless intruder alarm systems with outdoor beams, pet-friendly motion sensors, mobile app arming, and armed-response integration.
+                </p>
+              </div>
+              <div class="mt-4 pt-3 border-t border-slate-100">
+                <a href="#quote" data-service="Alarm Systems" class="service-select-link text-[13px] font-medium text-navy-900 hover:text-amberbrand-600 transition-colors">
+                  Enquire About Alarms &rarr;
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Service 3: Intercom Systems -->
+          <article class="bg-white rounded-xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-md transition-shadow flex flex-col">
+            <div class="aspect-[16/10] bg-slate-200 overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1585771724684-38269d6639fd?auto=format&amp;fit=crop&amp;w=800&amp;q=80"
+                alt="Video and audio gate intercom panel installed at a residential entrance"
+                class="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
+                loading="lazy"
+                onerror="this.onerror=null;this.src='https://placehold.co/800x500/0B192C/FFFFFF?text=Intercom+Systems';"
+              />
+            </div>
+            <div class="p-5 flex-1 flex flex-col justify-between">
+              <div>
+                <span class="text-[11px] font-medium uppercase tracking-wider text-amberbrand-600">Visitor Communication</span>
+                <h3 class="mt-1 text-[17px] font-semibold text-navy-900">
+                  Intercom Systems
+                </h3>
+                <p class="mt-2 text-[14px] text-slate-600 leading-relaxed">
+                  Crystal-clear audio and video gate intercoms, GSM intercom units, and multi-tenant complex entry systems with remote gate release.
+                </p>
+              </div>
+              <div class="mt-4 pt-3 border-t border-slate-100">
+                <a href="#quote" data-service="Intercom Systems" class="service-select-link text-[13px] font-medium text-navy-900 hover:text-amberbrand-600 transition-colors">
+                  Enquire About Intercoms &rarr;
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Service 4: Electric Fence Installation -->
+          <article class="bg-white rounded-xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-md transition-shadow flex flex-col">
+            <div class="aspect-[16/10] bg-slate-200 overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&amp;fit=crop&amp;w=800&amp;q=80"
+                alt="Perimeter wall security and high-voltage electric fencing protection"
+                class="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
+                loading="lazy"
+                onerror="this.onerror=null;this.src='https://placehold.co/800x500/0B192C/FFFFFF?text=Electric+Fence+Installation';"
+              />
+            </div>
+            <div class="p-5 flex-1 flex flex-col justify-between">
+              <div>
+                <span class="text-[11px] font-medium uppercase tracking-wider text-amberbrand-600">Perimeter Defence</span>
+                <h3 class="mt-1 text-[17px] font-semibold text-navy-900">
+                  Electric Fence Installation
+                </h3>
+                <p class="mt-2 text-[14px] text-slate-600 leading-relaxed">
+                  Wall-top and freestanding high-voltage electric fencing, heavy-duty energizers with battery backup, tension repairs, and compliance upgrades.
+                </p>
+              </div>
+              <div class="mt-4 pt-3 border-t border-slate-100">
+                <a href="#quote" data-service="Electric Fence Installation" class="service-select-link text-[13px] font-medium text-navy-900 hover:text-amberbrand-600 transition-colors">
+                  Enquire About Electric Fencing &rarr;
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Service 5: Gate Motor Installation & Repairs -->
+          <article class="bg-white rounded-xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-md transition-shadow flex flex-col">
+            <div class="aspect-[16/10] bg-slate-200 overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&amp;fit=crop&amp;w=800&amp;q=80"
+                alt="Automated residential driveway gate and secure property entrance"
+                class="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
+                loading="lazy"
+                onerror="this.onerror=null;this.src='https://placehold.co/800x500/0B192C/FFFFFF?text=Gate+Motor+Installation';"
+              />
+            </div>
+            <div class="p-5 flex-1 flex flex-col justify-between">
+              <div>
+                <span class="text-[11px] font-medium uppercase tracking-wider text-amberbrand-600">Gate Automation</span>
+                <h3 class="mt-1 text-[17px] font-semibold text-navy-900">
+                  Gate Motor Installation &amp; Repairs
+                </h3>
+                <p class="mt-2 text-[14px] text-slate-600 leading-relaxed">
+                  Sliding and swing gate motor installations, anti-theft steel brackets, backup battery replacements, remote programming, and rail repairs.
+                </p>
+              </div>
+              <div class="mt-4 pt-3 border-t border-slate-100">
+                <a href="#quote" data-service="Gate Motor Installation & Repairs" class="service-select-link text-[13px] font-medium text-navy-900 hover:text-amberbrand-600 transition-colors">
+                  Enquire About Gate Motors &rarr;
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Service 6: Access Control Systems -->
+          <article class="bg-white rounded-xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-md transition-shadow flex flex-col">
+            <div class="aspect-[16/10] bg-slate-200 overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?auto=format&amp;fit=crop&amp;w=800&amp;q=80"
+                alt="Electronic keypad and biometric access control reader for secure entry"
+                class="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
+                loading="lazy"
+                onerror="this.onerror=null;this.src='https://placehold.co/800x500/0B192C/FFFFFF?text=Access+Control+Systems';"
+              />
+            </div>
+            <div class="p-5 flex-1 flex flex-col justify-between">
+              <div>
+                <span class="text-[11px] font-medium uppercase tracking-wider text-amberbrand-600">Entry Management</span>
+                <h3 class="mt-1 text-[17px] font-semibold text-navy-900">
+                  Access Control Systems
+                </h3>
+                <p class="mt-2 text-[14px] text-slate-600 leading-relaxed">
+                  Biometric fingerprint scanners, RFID tag readers, magnetic locks, and keypad entry systems for offices, estates, and restricted areas.
+                </p>
+              </div>
+              <div class="mt-4 pt-3 border-t border-slate-100">
+                <a href="#quote" data-service="Access Control Systems" class="service-select-link text-[13px] font-medium text-navy-900 hover:text-amberbrand-600 transition-colors">
+                  Enquire About Access Control &rarr;
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Service 7: DStv Installation & Signal Repairs -->
+          <article class="bg-white rounded-xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-md transition-shadow flex flex-col">
+            <div class="aspect-[16/10] bg-slate-200 overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1544197150-b99a580bb7a8?auto=format&amp;fit=crop&amp;w=800&amp;q=80"
+                alt="Satellite dish alignment and signal cabling installation on roof"
+                class="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
+                loading="lazy"
+                onerror="this.onerror=null;this.src='https://placehold.co/800x500/0B192C/FFFFFF?text=DStv+Installation+Repairs';"
+              />
+            </div>
+            <div class="p-5 flex-1 flex flex-col justify-between">
+              <div>
+                <span class="text-[11px] font-medium uppercase tracking-wider text-amberbrand-600">Satellite &amp; Connectivity</span>
+                <h3 class="mt-1 text-[17px] font-semibold text-navy-900">
+                  DStv Installation &amp; Signal Repairs
+                </h3>
+                <p class="mt-2 text-[14px] text-slate-600 leading-relaxed">
+                  Precision satellite dish alignment, Smart LNB upgrades, Explora &amp; Extra View setups, communal complex distribution, and E48-32 signal fixes.
+                </p>
+              </div>
+              <div class="mt-4 pt-3 border-t border-slate-100">
+                <a href="#quote" data-service="DStv Installation & Signal Repairs" class="service-select-link text-[13px] font-medium text-navy-900 hover:text-amberbrand-600 transition-colors">
+                  Enquire About DStv Services &rarr;
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Service 8: Security System Upgrades -->
+          <article class="bg-white rounded-xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-md transition-shadow flex flex-col">
+            <div class="aspect-[16/10] bg-slate-200 overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1551703599-6b3e8379aa8c?auto=format&amp;fit=crop&amp;w=800&amp;q=80"
+                alt="Network video recorder and modern server rack security hardware upgrade"
+                class="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
+                loading="lazy"
+                onerror="this.onerror=null;this.src='https://placehold.co/800x500/0B192C/FFFFFF?text=Security+System+Upgrades';"
+              />
+            </div>
+            <div class="p-5 flex-1 flex flex-col justify-between">
+              <div>
+                <span class="text-[11px] font-medium uppercase tracking-wider text-amberbrand-600">Modernization</span>
+                <h3 class="mt-1 text-[17px] font-semibold text-navy-900">
+                  Security System Upgrades
+                </h3>
+                <p class="mt-2 text-[14px] text-slate-600 leading-relaxed">
+                  Upgrade grainy legacy cameras to sharp IP systems, expand storage capacity, eliminate blind spots, and add long-life lithium battery backups.
+                </p>
+              </div>
+              <div class="mt-4 pt-3 border-t border-slate-100">
+                <a href="#quote" data-service="Security System Upgrades" class="service-select-link text-[13px] font-medium text-navy-900 hover:text-amberbrand-600 transition-colors">
+                  Enquire About Upgrades &rarr;
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Service 9: Residential & Commercial Security Solutions -->
+          <article class="bg-white rounded-xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-md transition-shadow flex flex-col">
+            <div class="aspect-[16/10] bg-slate-200 overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&amp;fit=crop&amp;w=800&amp;q=80"
+                alt="Modern commercial office building and residential complex protected by integrated security"
+                class="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
+                loading="lazy"
+                onerror="this.onerror=null;this.src='https://placehold.co/800x500/0B192C/FFFFFF?text=Commercial+Security+Solutions';"
+              />
+            </div>
+            <div class="p-5 flex-1 flex flex-col justify-between">
+              <div>
+                <span class="text-[11px] font-medium uppercase tracking-wider text-amberbrand-600">Turnkey Protection</span>
+                <h3 class="mt-1 text-[17px] font-semibold text-navy-900">
+                  Residential &amp; Commercial Security Solutions
+                </h3>
+                <p class="mt-2 text-[14px] text-slate-600 leading-relaxed">
+                  End-to-end integrated security packages designed for private homes, housing complexes, retail stores, corporate offices, and industrial warehouses.
+                </p>
+              </div>
+              <div class="mt-4 pt-3 border-t border-slate-100">
+                <a href="#quote" data-service="Residential & Commercial Security Solutions" class="service-select-link text-[13px] font-medium text-navy-900 hover:text-amberbrand-600 transition-colors">
+                  Request Turnkey Quote &rarr;
+                </a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Numbered "Why Choose Us" Section (5 Crisp Architectural Facts) -->
+    <section id="why-choose-us" class="py-14 sm:py-20 bg-white border-b border-slate-200">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+
+          <!-- Left Column: Section Intro -->
+          <div class="lg:col-span-4 lg:sticky lg:top-24">
+            <span class="text-[11px] font-semibold tracking-[0.15em] uppercase text-amberbrand-600">
+              Why Choose Us
+            </span>
+            <h2 class="mt-1.5 text-2xl sm:text-[28px] font-semibold tracking-tight text-navy-900 leading-snug">
+              Five Reasons Cape Town Property Owners Trust Our Work
+            </h2>
+            <p class="mt-3 text-[15px] text-slate-600 leading-relaxed">
+              Security equipment is only as dependable as the team installing it. We combine commercial-grade hardware with disciplined workmanship on every project.
+            </p>
+            <div class="mt-6 p-4 rounded-xl bg-slate-50 border border-slate-200">
+              <p class="text-[13px] font-medium text-navy-900">Need urgent advice or a site visit?</p>
+              <p class="mt-1 text-[13px] text-slate-600">Speak directly with a technician on <a href="tel:+27796344839" class="font-semibold text-navy-900 underline decoration-amberbrand-500">079 634 4839</a>.</p>
+            </div>
+          </div>
+
+          <!-- Right Column: Numbered 01 to 05 List -->
+          <div class="lg:col-span-8 divide-y divide-slate-200 border-t border-b border-slate-200">
+
+            <!-- Fact 01 -->
+            <div class="py-5 sm:py-6 flex items-start gap-4 sm:gap-6">
+              <span class="text-lg sm:text-xl font-semibold text-amberbrand-600 tabular-nums pt-0.5">01</span>
+              <div>
+                <h3 class="text-[16px] sm:text-[17px] font-semibold text-navy-900">
+                  Tailored Cape Town On-Site Risk Assessments
+                </h3>
+                <p class="mt-1.5 text-[14px] text-slate-600 leading-relaxed">
+                  We inspect your perimeter walls, lighting conditions, entry points, and blind spots in person before recommending equipment—ensuring complete coverage without overselling unnecessary hardware.
+                </p>
+              </div>
+            </div>
+
+            <!-- Fact 02 -->
+            <div class="py-5 sm:py-6 flex items-start gap-4 sm:gap-6">
+              <span class="text-lg sm:text-xl font-semibold text-amberbrand-600 tabular-nums pt-0.5">02</span>
+              <div>
+                <h3 class="text-[16px] sm:text-[17px] font-semibold text-navy-900">
+                  Modern, Power-Outage Ready Hardware
+                </h3>
+                <p class="mt-1.5 text-[14px] text-slate-600 leading-relaxed">
+                  Every CCTV recorder, alarm control panel, electric fence energizer, and gate motor is engineered with reliable battery backup solutions so your property stays protected when grid power drops.
+                </p>
+              </div>
+            </div>
+
+            <!-- Fact 03 -->
+            <div class="py-5 sm:py-6 flex items-start gap-4 sm:gap-6">
+              <span class="text-lg sm:text-xl font-semibold text-amberbrand-600 tabular-nums pt-0.5">03</span>
+              <div>
+                <h3 class="text-[16px] sm:text-[17px] font-semibold text-navy-900">
+                  Neat, Concealed &amp; Tamper-Resistant Cabling
+                </h3>
+                <p class="mt-1.5 text-[14px] text-slate-600 leading-relaxed">
+                  We route cables cleanly through weatherproof conduit and sealed junction boxes—protecting wiring against Cape Town coastal weather, tampering, and visual clutter.
+                </p>
+              </div>
+            </div>
+
+            <!-- Fact 04 -->
+            <div class="py-5 sm:py-6 flex items-start gap-4 sm:gap-6">
+              <span class="text-lg sm:text-xl font-semibold text-amberbrand-600 tabular-nums pt-0.5">04</span>
+              <div>
+                <h3 class="text-[16px] sm:text-[17px] font-semibold text-navy-900">
+                  Affordable, Itemised &amp; Transparent Pricing
+                </h3>
+                <p class="mt-1.5 text-[14px] text-slate-600 leading-relaxed">
+                  You receive a clear, written quotation breaking down hardware and labour upfront—with competitive packages suited to homeowners, body corporates, and commercial businesses.
+                </p>
+              </div>
+            </div>
+
+            <!-- Fact 05 -->
+            <div class="py-5 sm:py-6 flex items-start gap-4 sm:gap-6">
+              <span class="text-lg sm:text-xl font-semibold text-amberbrand-600 tabular-nums pt-0.5">05</span>
+              <div>
+                <h3 class="text-[16px] sm:text-[17px] font-semibold text-navy-900">
+                  Dedicated After-Sales Support &amp; Ongoing Maintenance
+                </h3>
+                <p class="mt-1.5 text-[14px] text-slate-600 leading-relaxed">
+                  Our relationship continues after handover. From configuring mobile viewing on your phone to fast fault diagnostics, battery swaps, and signal repairs, our local team is always reachable.
+                </p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Local Suburb Coverage & Local SEO FAQ Section -->
+    <section id="coverage" class="py-14 sm:py-20 bg-slate-50 border-b border-slate-200">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12">
+
+          <!-- Left Column: Cape Town Areas Served (Local Search Authority) -->
+          <div class="lg:col-span-5">
+            <span class="text-[11px] font-semibold tracking-[0.15em] uppercase text-amberbrand-600">
+              Service Coverage
+            </span>
+            <h2 class="mt-1.5 text-2xl sm:text-[26px] font-semibold tracking-tight text-navy-900">
+              Areas We Serve Across Cape Town
+            </h2>
+            <p class="mt-2.5 text-[14px] text-slate-600 leading-relaxed">
+              Our mobile installation and repair teams operate daily across Cape Town and surrounding Western Cape suburbs:
+            </p>
+
+            <div class="mt-5 bg-white rounded-xl border border-slate-200 p-5 space-y-4">
+              <div>
+                <h3 class="text-[13px] font-semibold uppercase tracking-wider text-navy-900">City Bowl &amp; Atlantic Seaboard</h3>
+                <p class="mt-1 text-[13px] text-slate-600">Cape Town CBD, Gardens, Oranjezicht, Sea Point, Green Point, Camps Bay, Woodstock</p>
+              </div>
+              <div class="border-t border-slate-100 pt-3">
+                <h3 class="text-[13px] font-semibold uppercase tracking-wider text-navy-900">Southern Suburbs</h3>
+                <p class="mt-1 text-[13px] text-slate-600">Claremont, Rondebosch, Newlands, Constantia, Wynberg, Kenilworth, Tokai, Bergvliet</p>
+              </div>
+              <div class="border-t border-slate-100 pt-3">
+                <h3 class="text-[13px] font-semibold uppercase tracking-wider text-navy-900">Northern Suburbs</h3>
+                <p class="mt-1 text-[13px] text-slate-600">Bellville, Durbanville, Brackenfell, Parow, Goodwood, Tygervalley, Panorama</p>
+              </div>
+              <div class="border-t border-slate-100 pt-3">
+                <h3 class="text-[13px] font-semibold uppercase tracking-wider text-navy-900">West Coast &amp; Helderberg</h3>
+                <p class="mt-1 text-[13px] text-slate-600">Milnerton, Table View, Bloubergstrand, Parklands, Century City, Somerset West</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Local SEO FAQ Accordion -->
+          <div id="faq" class="lg:col-span-7">
+            <span class="text-[11px] font-semibold tracking-[0.15em] uppercase text-amberbrand-600">
+              Frequently Asked Questions
+            </span>
+            <h2 class="mt-1.5 text-2xl sm:text-[26px] font-semibold tracking-tight text-navy-900">
+              Common Questions About Security Installations
+            </h2>
+            <p class="mt-2.5 text-[14px] text-slate-600 leading-relaxed">
+              Clear answers to help you plan your CCTV, fencing, or automation installation.
+            </p>
+
+            <div class="mt-5 space-y-3" id="faq-accordion">
+
+              <div class="bg-white rounded-xl border border-slate-200 overflow-hidden">
+                <button type="button" class="faq-btn w-full px-5 py-4 text-left flex items-center justify-between gap-4 font-medium text-[15px] text-navy-900 hover:bg-slate-50/70 transition-colors" aria-expanded="true">
+                  <span>Which areas in Cape Town do you cover for CCTV and security installations?</span>
+                  <span class="faq-indicator text-amberbrand-600 font-semibold text-lg leading-none">&minus;</span>
+                </button>
+                <div class="faq-panel px-5 pb-4 text-[14px] text-slate-600 leading-relaxed">
+                  We service all of Cape Town and surrounding suburbs, including Cape Town CBD, the Southern Suburbs (Claremont, Constantia, Rondebosch, Tokai), Northern Suburbs (Bellville, Durbanville, Brackenfell), Atlantic Seaboard, Milnerton, Table View, Bloubergstrand, and Somerset West.
+                </div>
+              </div>
+
+              <div class="bg-white rounded-xl border border-slate-200 overflow-hidden">
+                <button type="button" class="faq-btn w-full px-5 py-4 text-left flex items-center justify-between gap-4 font-medium text-[15px] text-navy-900 hover:bg-slate-50/70 transition-colors" aria-expanded="false">
+                  <span>Will my CCTV cameras, electric fence, and gate motor still work during power outages?</span>
+                  <span class="faq-indicator text-amberbrand-600 font-semibold text-lg leading-none">+</span>
+                </button>
+                <div class="faq-panel hidden px-5 pb-4 text-[14px] text-slate-600 leading-relaxed">
+                  Yes. All our CCTV recorders, alarm panels, electric fence energizers, and sliding or swing gate motors can be equipped with dedicated backup batteries and UPS units so your security remains active during power interruptions.
+                </div>
+              </div>
+
+              <div class="bg-white rounded-xl border border-slate-200 overflow-hidden">
+                <button type="button" class="faq-btn w-full px-5 py-4 text-left flex items-center justify-between gap-4 font-medium text-[15px] text-navy-900 hover:bg-slate-50/70 transition-colors" aria-expanded="false">
+                  <span>Can I view my Cape Town CCTV cameras live on my smartphone?</span>
+                  <span class="faq-indicator text-amberbrand-600 font-semibold text-lg leading-none">+</span>
+                </button>
+                <div class="faq-panel hidden px-5 pb-4 text-[14px] text-slate-600 leading-relaxed">
+                  Yes. Every modern HD and IP camera system we install is configured with secure mobile app access on iOS and Android, allowing you to view live footage, playback recordings, and receive motion alerts from anywhere.
+                </div>
+              </div>
+
+              <div class="bg-white rounded-xl border border-slate-200 overflow-hidden">
+                <button type="button" class="faq-btn w-full px-5 py-4 text-left flex items-center justify-between gap-4 font-medium text-[15px] text-navy-900 hover:bg-slate-50/70 transition-colors" aria-expanded="false">
+                  <span>Do you offer repairs and upgrades for existing security systems?</span>
+                  <span class="faq-indicator text-amberbrand-600 font-semibold text-lg leading-none">+</span>
+                </button>
+                <div class="faq-panel hidden px-5 pb-4 text-[14px] text-slate-600 leading-relaxed">
+                  Yes. In addition to new installations, we repair faulty gate motors, realign DStv dishes, replace failing backup batteries, fix electric fence faults, and upgrade older analog CCTV setups to crisp high-definition IP cameras.
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Direct-to-Mailbox Quote & Contact Form Section -->
+    <section id="quote" class="py-14 sm:py-20 bg-white">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+
+          <!-- Left Column: Direct Contact Information (NAP Consistency) -->
+          <div class="lg:col-span-5 space-y-6">
+            <div>
+              <span class="text-[11px] font-semibold tracking-[0.15em] uppercase text-amberbrand-600">
+                Request a Free Quote
+              </span>
+              <h2 class="mt-1.5 text-2xl sm:text-[28px] font-semibold tracking-tight text-navy-900">
+                Secure Your Property With Confidence
+              </h2>
+              <p class="mt-2.5 text-[15px] text-slate-600 leading-relaxed">
+                Complete the quote form and your enquiry will be delivered straight to our inbox at <span class="font-medium text-navy-900">info@capetowncctvinstallation.co.za</span>. We respond promptly to arrange a free site visit or estimate.
+              </p>
+            </div>
+
+            <!-- Direct Contact Cards -->
+            <div class="space-y-3">
+              <a href="tel:+27796344839" class="block p-4 rounded-xl border border-slate-200 hover:border-navy-900 transition-colors bg-slate-50/60">
+                <span class="block text-[11px] font-semibold uppercase tracking-wider text-amberbrand-600">Call or WhatsApp</span>
+                <span class="mt-0.5 block text-[16px] font-semibold text-navy-900">+27 79 634 4839 (079 634 4839)</span>
+                <span class="block text-[12px] text-slate-500 mt-0.5">Direct line for quotes, bookings &amp; urgent support</span>
+              </a>
+
+              <a href="mailto:info@capetowncctvinstallation.co.za" class="block p-4 rounded-xl border border-slate-200 hover:border-navy-900 transition-colors bg-slate-50/60">
+                <span class="block text-[11px] font-semibold uppercase tracking-wider text-amberbrand-600">Email Mailbox</span>
+                <span class="mt-0.5 block text-[15px] font-semibold text-navy-900 break-all">info@capetowncctvinstallation.co.za</span>
+                <span class="block text-[12px] text-slate-500 mt-0.5">Send floor plans, photos, or tender specifications</span>
+              </a>
+
+              <div class="p-4 rounded-xl border border-slate-200 bg-slate-50/60">
+                <span class="block text-[11px] font-semibold uppercase tracking-wider text-amberbrand-600">Location &amp; Operating Hours</span>
+                <span class="mt-0.5 block text-[15px] font-semibold text-navy-900">Cape Town, Western Cape, South Africa</span>
+                <span class="block text-[12px] text-slate-500 mt-0.5">Mon – Sat: 07:30 – 18:00 • 24/7 Emergency Support</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Direct-to-Mailbox Quote Form -->
+          <div class="lg:col-span-7">
+            <div class="bg-slate-50 border border-slate-200 rounded-xl p-6 sm:p-8 shadow-sm">
+              <h3 class="text-[18px] font-semibold text-navy-900">
+                Send an Enquiry to Our Mailbox
+              </h3>
+              <p class="mt-1 text-[13px] text-slate-500">
+                All fields marked with * are required so we can prepare an accurate quotation.
+              </p>
+
+              <!-- FormSubmit configured directly for info@capetowncctvinstallation.co.za -->
+              <form id="quote-form" action="https://formsubmit.co/info@capetowncctvinstallation.co.za" method="POST" class="mt-6 space-y-4">
+                <!-- FormSubmit Hidden Configuration -->
+                <input type="hidden" name="_subject" value="New Security Quote Request - Cape Town CCTV Installation" />
+                <input type="hidden" name="_template" value="table" />
+                <input type="hidden" name="_captcha" value="false" />
+                <input type="text" name="_honey" class="hidden" tabindex="-1" autocomplete="off" />
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label for="full_name" class="block text-[13px] font-medium text-navy-900 mb-1">Full Name *</label>
+                    <input
+                      type="text"
+                      id="full_name"
+                      name="Full Name"
+                      required
+                      placeholder="e.g. Thabo van der Merwe"
+                      class="w-full px-3.5 py-2.5 rounded-lg bg-white border border-slate-300 text-[14px] text-slate-800 placeholder:text-slate-400 focus:outline-none focus:border-navy-900"
+                    />
+                  </div>
+                  <div>
+                    <label for="phone" class="block text-[13px] font-medium text-navy-900 mb-1">Phone / WhatsApp Number *</label>
+                    <input
+                      type="tel"
+                      id="phone"
+                      name="Phone / WhatsApp"
+                      required
+                      placeholder="e.g. 079 634 4839"
+                      class="w-full px-3.5 py-2.5 rounded-lg bg-white border border-slate-300 text-[14px] text-slate-800 placeholder:text-slate-400 focus:outline-none focus:border-navy-900"
+                    />
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label for="email" class="block text-[13px] font-medium text-navy-900 mb-1">Email Address *</label>
+                    <input
+                      type="email"
+                      id="email"
+                      name="Email Address"
+                      required
+                      placeholder="you@example.co.za"
+                      class="w-full px-3.5 py-2.5 rounded-lg bg-white border border-slate-300 text-[14px] text-slate-800 placeholder:text-slate-400 focus:outline-none focus:border-navy-900"
+                    />
+                  </div>
+                  <div>
+                    <label for="suburb" class="block text-[13px] font-medium text-navy-900 mb-1">Suburb / Area in Cape Town *</label>
+                    <input
+                      type="text"
+                      id="suburb"
+                      name="Cape Town Suburb"
+                      required
+                      placeholder="e.g. Claremont, Durbanville, Table View"
+                      class="w-full px-3.5 py-2.5 rounded-lg bg-white border border-slate-300 text-[14px] text-slate-800 placeholder:text-slate-400 focus:outline-none focus:border-navy-900"
+                    />
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label for="service_required" class="block text-[13px] font-medium text-navy-900 mb-1">Service Required *</label>
+                    <select
+                      id="service_required"
+                      name="Service Required"
+                      required
+                      class="w-full px-3.5 py-2.5 rounded-lg bg-white border border-slate-300 text-[14px] text-slate-800 focus:outline-none focus:border-navy-900"
+                    >
+                      <option value="CCTV Camera Installation & Maintenance">CCTV Camera Installation &amp; Maintenance</option>
+                      <option value="Alarm Systems">Alarm Systems</option>
+                      <option value="Intercom Systems">Intercom Systems</option>
+                      <option value="Electric Fence Installation">Electric Fence Installation</option>
+                      <option value="Gate Motor Installation & Repairs">Gate Motor Installation &amp; Repairs</option>
+                      <option value="Access Control Systems">Access Control Systems</option>
+                      <option value="DStv Installation & Signal Repairs">DStv Installation &amp; Signal Repairs</option>
+                      <option value="Security System Upgrades">Security System Upgrades</option>
+                      <option value="Residential & Commercial Security Solutions">Residential &amp; Commercial Security Solutions</option>
+                    </select>
+                  </div>
+                  <div>
+                    <label for="property_type" class="block text-[13px] font-medium text-navy-900 mb-1">Property Type *</label>
+                    <select
+                      id="property_type"
+                      name="Property Type"
+                      required
+                      class="w-full px-3.5 py-2.5 rounded-lg bg-white border border-slate-300 text-[14px] text-slate-800 focus:outline-none focus:border-navy-900"
+                    >
+                      <option value="Residential Home">Residential Home</option>
+                      <option value="Housing Complex / Estate">Housing Complex / Estate</option>
+                      <option value="Commercial Office / Retail">Commercial Office / Retail</option>
+                      <option value="Industrial Warehouse">Industrial Warehouse</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div>
+                  <label for="message" class="block text-[13px] font-medium text-navy-900 mb-1">Project Details or Requirements *</label>
+                  <textarea
+                    id="message"
+                    name="Project Details"
+                    rows="3"
+                    required
+                    placeholder="Briefly describe what you need (e.g., number of cameras, gate motor repair, electric fence length, or preferred call-back time)..."
+                    class="w-full px-3.5 py-2.5 rounded-lg bg-white border border-slate-300 text-[14px] text-slate-800 placeholder:text-slate-400 focus:outline-none focus:border-navy-900"
+                  ></textarea>
+                </div>
+
+                <div class="pt-1 flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
+                  <button
+                    id="submit-btn"
+                    type="submit"
+                    class="px-6 py-3 rounded-lg bg-navy-900 hover:bg-navy-800 text-white font-medium text-[14px] transition-colors shadow-sm cursor-pointer"
+                  >
+                    Send Request to Mailbox
+                  </button>
+                  <button
+                    id="whatsapp-quote-btn"
+                    type="button"
+                    class="px-5 py-3 rounded-lg bg-white hover:bg-slate-100 border border-slate-300 text-navy-900 font-medium text-[14px] transition-colors cursor-pointer"
+                  >
+                    Or Send via WhatsApp
+                  </button>
+                </div>
+
+                <!-- Dynamic Submission Status Box (Replaces any browser alert) -->
+                <div id="form-feedback" class="hidden rounded-lg p-4 text-[13px] leading-relaxed" role="status" aria-live="polite"></div>
+              </form>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Formal Architectural Footer with Complete NAP & Local Links -->
+  <footer class="bg-navy-950 text-slate-300 border-t border-white/10">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-12">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-8 pb-10 border-b border-white/10">
+
+        <!-- Brand & Tagline -->
+        <div class="md:col-span-5 space-y-3">
+          <div class="flex items-center gap-3">
+            <div class="w-8 h-8 rounded-lg bg-navy-900 border border-white/15 flex items-center justify-center">
+              <svg class="w-4 h-4 text-amberbrand-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 3l7 3v5c0 4.97-3.05 9.18-7 10-3.95-.82-7-5.03-7-10V6l7-3z" />
+                <circle cx="12" cy="11" r="2.2" />
+              </svg>
+            </div>
+            <span class="text-[15px] font-semibold tracking-tight text-white">CAPE TOWN CCTV INSTALLATION</span>
+          </div>
+          <p class="text-[13px] text-amberbrand-500 font-medium">
+            Protecting Cape Town, One Camera at a Time.
+          </p>
+          <p class="text-[13px] text-slate-400 leading-relaxed max-w-sm">
+            Reliable residential, commercial, and industrial security installations, repairs, and upgrades across Cape Town and surrounding suburbs.
+          </p>
+          <div class="pt-1">
+            <a href="https://www.facebook.com/share/1CU8okfTYy/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-[13px] text-white hover:text-amberbrand-500 transition-colors">
+              <span>Follow Cape Town CCTV Installation on Facebook &rarr;</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Core Services Links -->
+        <div class="md:col-span-4 space-y-2.5">
+          <h3 class="text-[12px] font-semibold uppercase tracking-wider text-white">Security Services</h3>
+          <ul class="space-y-1.5 text-[13px] text-slate-400">
+            <li><a href="#services" class="hover:text-white transition-colors">CCTV Camera Installation &amp; Maintenance</a></li>
+            <li><a href="#services" class="hover:text-white transition-colors">Alarm Systems &amp; Outdoor Beams</a></li>
+            <li><a href="#services" class="hover:text-white transition-colors">Electric Fence Installation</a></li>
+            <li><a href="#services" class="hover:text-white transition-colors">Gate Motor Installation &amp; Repairs</a></li>
+            <li><a href="#services" class="hover:text-white transition-colors">Intercom &amp; Access Control Systems</a></li>
+            <li><a href="#services" class="hover:text-white transition-colors">DStv Installation &amp; Signal Repairs</a></li>
+          </ul>
+        </div>
+
+        <!-- Direct Contact Details (NAP) -->
+        <div class="md:col-span-3 space-y-2.5">
+          <h3 class="text-[12px] font-semibold uppercase tracking-wider text-white">Contact Details</h3>
+          <ul class="space-y-2 text-[13px] text-slate-400">
+            <li>
+              <span class="block text-slate-500 text-[11px] uppercase">Service Area</span>
+              <span class="text-slate-200">Cape Town &amp; Surrounding Areas, WC</span>
+            </li>
+            <li>
+              <span class="block text-slate-500 text-[11px] uppercase">Call / WhatsApp</span>
+              <a href="tel:+27796344839" class="text-slate-200 hover:text-amberbrand-500 transition-colors">+27 79 634 4839</a>
+            </li>
+            <li>
+              <span class="block text-slate-500 text-[11px] uppercase">Email</span>
+              <a href="mailto:info@capetowncctvinstallation.co.za" class="text-slate-200 hover:text-amberbrand-500 transition-colors break-all">info@capetowncctvinstallation.co.za</a>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+
+      <!-- Bottom Copyright -->
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-[12px] text-slate-500">
+        <p>&copy; <span id="current-year"></span> Cape Town CCTV Installation. All rights reserved.</p>
+        <p>Safe. Secure. Connected. Protect Your World With Confidence.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive Scripts: Mobile Navigation, FAQ Accordion, Service Pre-Select & Direct Mailbox Submission -->
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      // Dynamic Copyright Year
+      const yearEl = document.getElementById('current-year');
+      if (yearEl) {
+        yearEl.textContent = new Date().getFullYear();
+      }
+
+      // Mobile Menu Toggle
+      const menuBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      const iconOpen = document.getElementById('menu-icon-open');
+      const iconClose = document.getElementById('menu-icon-close');
+
+      if (menuBtn && mobileMenu) {
+        menuBtn.addEventListener('click', function () {
+          const isHidden = mobileMenu.classList.contains('hidden');
+          mobileMenu.classList.toggle('hidden');
+          iconOpen.classList.toggle('hidden', isHidden);
+          iconClose.classList.toggle('hidden', !isHidden);
+          menuBtn.setAttribute('aria-expanded', String(isHidden));
+        });
+
+        // Close mobile menu when clicking a link
+        mobileMenu.querySelectorAll('a').forEach(function (link) {
+          link.addEventListener('click', function () {
+            mobileMenu.classList.add('hidden');
+            iconOpen.classList.remove('hidden');
+            iconClose.classList.add('hidden');
+            menuBtn.setAttribute('aria-expanded', 'false');
+          });
+        });
+      }
+
+      // Service Card "Enquire" Links -> Auto-select Service in Quote Dropdown
+      const serviceDropdown = document.getElementById('service_required');
+      document.querySelectorAll('.service-select-link').forEach(function (link) {
+        link.addEventListener('click', function () {
+          const selectedService = this.getAttribute('data-service');
+          if (serviceDropdown && selectedService) {
+            serviceDropdown.value = selectedService;
+          }
+        });
+      });
+
+      // FAQ Accordion Logic
+      const faqButtons = document.querySelectorAll('.faq-btn');
+      faqButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const panel = this.nextElementSibling;
+          const indicator = this.querySelector('.faq-indicator');
+          const isExpanded = this.getAttribute('aria-expanded') === 'true';
+
+          // Collapse all panels first
+          faqButtons.forEach(function (otherBtn) {
+            otherBtn.setAttribute('aria-expanded', 'false');
+            otherBtn.nextElementSibling.classList.add('hidden');
+            otherBtn.querySelector('.faq-indicator').textContent = '+';
+          });
+
+          // Open clicked panel if it was closed
+          if (!isExpanded) {
+            this.setAttribute('aria-expanded', 'true');
+            panel.classList.remove('hidden');
+            indicator.textContent = '\u2212';
+          }
+        });
+      });
+
+      // Direct-to-Mailbox AJAX Form Submission (FormSubmit -> info@capetowncctvinstallation.co.za)
+      const quoteForm = document.getElementById('quote-form');
+      const submitBtn = document.getElementById('submit-btn');
+      const feedbackBox = document.getElementById('form-feedback');
+
+      if (quoteForm) {
+        quoteForm.addEventListener('submit', async function (e) {
+          e.preventDefault();
+
+          const formData = new FormData(quoteForm);
+          const originalBtnText = submitBtn.textContent;
+          submitBtn.disabled = true;
+          submitBtn.textContent = 'Sending to Mailbox...';
+
+          feedbackBox.className = 'hidden rounded-lg p-4 text-[13px] leading-relaxed';
+
+          try {
+            const response = await fetch('https://formsubmit.co/ajax/info@capetowncctvinstallation.co.za', {
+              method: 'POST',
+              headers: {
+                'Accept': 'application/json'
+              },
+              body: formData
+            });
+
+            if (response.ok) {
+              feedbackBox.className = 'rounded-lg p-4 text-[13px] leading-relaxed bg-emerald-50 border border-emerald-200 text-emerald-900';
+              feedbackBox.innerHTML = '<strong>Thank you — your quote request has been sent!</strong> Your details have been dispatched to <strong>info@capetowncctvinstallation.co.za</strong>. A technician will contact you shortly.';
+              quoteForm.reset();
+            } else {
+              throw new Error('Mail relay unavailable');
+            }
+          } catch (error) {
+            // Reliable fallback: compose direct mailto if offline or first-time FormSubmit activation is pending
+            const name = formData.get('Full Name') || '';
+            const phone = formData.get('Phone / WhatsApp') || '';
+            const suburb = formData.get('Cape Town Suburb') || '';
+            const service = formData.get('Service Required') || '';
+            const property = formData.get('Property Type') || '';
+            const details = formData.get('Project Details') || '';
+
+            const mailSubject = encodeURIComponent('Quote Request: ' + service + ' (' + suburb + ')');
+            const mailBody = encodeURIComponent(
+              'Name: ' + name + '\n' +
+              'Phone / WhatsApp: ' + phone + '\n' +
+              'Suburb: ' + suburb + '\n' +
+              'Service Required: ' + service + '\n' +
+              'Property Type: ' + property + '\n\n' +
+              'Project Details:\n' + details
+            );
+
+            feedbackBox.className = 'rounded-lg p-4 text-[13px] leading-relaxed bg-amber-50 border border-amber-200 text-amber-950';
+            feedbackBox.innerHTML = '<strong>Direct Email Option:</strong> Click <a href="mailto:info@capetowncctvinstallation.co.za?subject=' + mailSubject + '&body=' + mailBody + '" class="underline font-semibold">here to open your email app pre-filled</a> to send directly to <strong>info@capetowncctvinstallation.co.za</strong>, or click <strong>Or Send via WhatsApp</strong>.';
+          } finally {
+            submitBtn.disabled = false;
+            submitBtn.textContent = originalBtnText;
+          }
+        });
+      }
+
+      // Instant Pre-Filled WhatsApp Quote Option
+      const whatsappQuoteBtn = document.getElementById('whatsapp-quote-btn');
+      if (whatsappQuoteBtn && quoteForm) {
+        whatsappQuoteBtn.addEventListener('click', function () {
+          const name = document.getElementById('full_name').value.trim();
+          const suburb = document.getElementById('suburb').value.trim();
+          const service = document.getElementById('service_required').value;
+          const property = document.getElementById('property_type').value;
+          const details = document.getElementById('message').value.trim();
+
+          let text = 'Hi Cape Town CCTV Installation, I would like a quote.\n';
+          if (name) text += 'Name: ' + name + '\n';
+          if (suburb) text += 'Suburb: ' + suburb + '\n';
+          text += 'Service: ' + service + '\n';
+          text += 'Property: ' + property + '\n';
+          if (details) text += 'Details: ' + details;
+
+          const waUrl = 'https://wa.me/27796344839?text=' + encodeURIComponent(text);
+          window.open(waUrl, '_blank', 'noopener,noreferrer');
+        });
+      }
+    });
+  </script>
+</body>
+</html>
